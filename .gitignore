@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Streamlit runtime output
+*.log
+.streamlit/secrets.toml
+
+# Overpass response cache (regenerated on demand, can be hundreds of MB)
+.infra_cache/
+infra_cache/
+
+# Generated KMZ output
+Output/
+*_Exsisting.kmz
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
